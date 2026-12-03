@@ -34,10 +34,8 @@
 SSH into your **OpenWrt** or **ImmortalWrt** router with an active internet connection and run:
 
 ```sh
-wget -qO- https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main/install.sh | sh
+wget -qO- https://raw.githubusercontent.com/skt12j/jrcn/main/install.sh | sh
 ```
-
-*(Replace `YOUR_GITHUB_USERNAME/YOUR_REPO_NAME` with your actual GitHub repository path.)*
 
 ---
 
