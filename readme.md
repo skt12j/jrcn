@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://jrcn.jrjn.org/assets/img/logo.png" alt="JRCN Enterprise Logo" width="140" />
+  <img src="https://jrcn-pw.duckdns.org/assets/img/logo.png" alt="JRCN Enterprise Logo" width="140" />
 
   <h1>JRCN Enterprise — Cloud-Managed OpenWrt Piso WiFi (v4.0)</h1>
   <p><strong>Zero-Secret Provisioned, Hardware-Locked OpenWrt &amp; ImmortalWrt Piso WiFi Ecosystem with Anti-Lag CAKE QoS, Multi-ESP32 Coin Boxes &amp; EMV QR Ph Billing</strong></p>
